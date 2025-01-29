@@ -192,7 +192,7 @@ $ git -C content/doc/ pull origin master
 Edit `nanoc.yaml` file and update the URLs for the download links (search for line starting with `release:` and the URLs should be below this line), i.e. replace old version with new version. Also in case there are new images for certain project, add them with new unique key, e.g. to add Orange Pi 4 LTS (which is RK3399 device) add following line somewhere where other RK3399 URLs are located:
 
 ```
-  rockchip.rk3399_orangepi4lts: https://le-builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-4.3-orangepi-4-lts.img.gz
+  rockchip.rk3399_orangepi4lts: https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-4.3-orangepi-4-lts.img.gz
 ```
 
 In case new device/download link was added, you need to adapt also the individual download page by adding a download button. For example to add download button for the Orange Pi 4 LTS to RK3399 download page you have to edit the file `content/get/linux/rockchip.html`. Find the section with download buttons, copy one section and change as necessary. The result should look like this:
