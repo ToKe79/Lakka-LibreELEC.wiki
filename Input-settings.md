@@ -6,6 +6,12 @@ When there is an configuration already available from this repository, you shoul
 
 If your joypad is already supported, it will work out of the box. Otherwise you will need to "map" or "bind" the buttons on the control to RetroArch and then create your own configuration file. This process takes approximately one minute for most joypads.
 
+## Pairing a Bluetooth gamepad
+
+Put your gamepad to pairing mode and navigate to to Settings &rarr; Bluetooth. Lakka will search for nearby devices. Select the device you want to pair and confirm. After couple of seconds your gamepad should be paired and, if a configuration exists, autoconfigured.
+
+If you later pair your gamepad with a different console/computer, you have to pair the gamepad with Lakka again. Before that you have to remove the previous pairing of that gamepad from Lakka. Navigate to Settings &rarr; Bluetooth, wait until devices are show, navigate to your gamepad and press <kbd>Start</kbd> button on your gamepad or <kbd>Space</kbd> key on your keyboard. Notification will pop-up that the pairing was removed. Restart RetroArch and pair your gamepad as described above.
+
 ## Mapping
 
 When configuring a joypad, keep in mind that RetroArch joypad abstraction is inspired by the SNES pad for the placement of the buttons ABXY:
